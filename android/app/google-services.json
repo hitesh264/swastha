@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "452337994699",
+    "project_id": "medical-records-dbbaf",
+    "storage_bucket": "medical-records-dbbaf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:452337994699:android:b282c64960f6c52650044e",
+        "android_client_info": {
+          "package_name": "com.example.medical_records"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGKy1zfrIkiBKlpo-ebbrWdWglp8XhLb4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
